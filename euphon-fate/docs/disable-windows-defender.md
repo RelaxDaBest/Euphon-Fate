@@ -12,8 +12,6 @@
 
 5\. Turn <mark style="color:$success;">**Real-time protection**</mark> and <mark style="color:orange;">**Tamper protection Off**</mark><mark style="color:orange;">.</mark>
 
-<figure><img src="../.gitbook/assets/defender-settings.png" alt=""><figcaption></figcaption></figure>
-
 ## Disable Windows Defender with dControl
 
 {% file src="../.gitbook/assets/dControl.zip" %}
