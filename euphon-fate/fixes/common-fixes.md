@@ -82,7 +82,7 @@ If your PC is <mark style="color:red;">**stuck**</mark> or won't boot properly a
 
 ```
 mountvol S: /S
-rmdir /S /Q S:\EFI\OEM
+rmdir /S /Q S:\\EFI\\OEM
 bcdedit /deletevalue {fwbootmgr} bootsequence
 bcdedit /set {fwbootmgr} displayorder {bootmgr} /addfirst
 ```
