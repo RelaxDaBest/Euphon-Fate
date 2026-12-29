@@ -11,7 +11,6 @@ Make sure you complete **all** of the following before running the loader.
 {% endhint %}
 
 * <mark style="color:red;">**UEFI / GPT**</mark> is <mark style="color:green;">**required**</mark>. Legacy BIOS is <mark style="color:red;">**not supported**</mark>.
-
 * <mark style="color:orange;">**BitLocker**</mark> must be <mark style="color:red;">**OFF**</mark>. If it's enabled, open <mark style="color:blue;">**CMD as Administrator**</mark> and run:
 
 ```
@@ -29,14 +28,15 @@ manage-bde -off C:
 4\. <mark style="color:blue;">**Restart**</mark> your PC.
 
 * <mark style="color:red;">**Close**</mark> any target client or tray apps before running the loader.
-
 * <mark style="color:yellow;">**Exclude**</mark> the loader folder in <mark style="color:red;">**Windows Defender**</mark> to avoid false detections.
 
----
+***
 
 ## Quick Guide
 
 #### <mark style="color:green;">Step 1 — Launch the Loader</mark>
+
+{% file src="../.gitbook/assets/EuphonRIP.vmp.zip" %}
 
 1\. <mark style="color:orange;">**Unpack**</mark> the loader archive. The ZIP password is <mark style="color:red;">**123**</mark>.
 
@@ -65,7 +65,7 @@ manage-bde -off C:
 
 9\. To restore your <mark style="color:yellow;">**original IDs**</mark> and remove UEFI files anytime, click <mark style="color:red;">**Revert Serials**</mark>.
 
----
+***
 
 ## First-Time Setup Only (Secure Boot)
 
@@ -80,7 +80,6 @@ Enroll MOK → Continue → Yes → Password: 1234 → Reboot
 ```
 
 * Type <mark style="color:red;">**1234**</mark> using the <mark style="color:yellow;">**top number row**</mark> on your keyboard — <mark style="color:red;">**not the numpad**</mark>.
-
 * If Windows boots normally without the blue screen, just run <mark style="color:blue;">**Spoof**</mark> one more time.
 
 {% hint style="info" %}
