@@ -23,3 +23,5 @@
 3\. Run <mark style="color:green;">**dControl.exe**</mark>.
 
 4\. Click <mark style="color:blue;">**Disable Windows Defender**</mark>.
+
+<figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
