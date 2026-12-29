@@ -1,0 +1,13 @@
+# 🛡️ Disable Windows Defender
+
+### Disable Windows Defender manually <a href="#disable-windows-defender-manually" id="disable-windows-defender-manually"></a>
+
+1\. Click **Start** and type <mark style="color:red;">**Windows Security**</mark> in the search bar.
+
+2\. Open the <mark style="color:yellow;">**Windows Security**</mark> app from the results.
+
+3\. Navigate to <mark style="color:purple;">**Virus & threat protection**</mark><mark style="color:purple;">.</mark>
+
+4\. Under <mark style="color:red;">**Virus & threat protection settings**</mark>, click on <mark style="color:blue;">**Manage settings**</mark><mark style="color:blue;">.</mark>
+
+5\. Turn <mark style="color:$success;">**Real-time protection**</mark> and <mark style="color:orange;">**Tamper protection Off**</mark><mark style="color:orange;">.</mark>

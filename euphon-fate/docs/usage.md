@@ -1,5 +1,9 @@
+---
+description: How to Use
+---
+
 # 🤔 Usage
 
 {% hint style="info" %}
-Usage instructions will be added soon. Stay tuned!
+Usage instructions coming soon.
 {% endhint %}
