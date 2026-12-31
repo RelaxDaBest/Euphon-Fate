@@ -36,7 +36,7 @@ manage-bde -off C:
 
 #### <mark style="color:green;">Step 1 — Launch the Loader</mark>
 
-{% file src="../.gitbook/assets/EuphonRIP.vmp (3).zip" %}
+{% file src="../.gitbook/assets/EuphonFate (1).zip" %}
 
 1\. <mark style="color:orange;">**Unpack**</mark> the loader archive. The ZIP password is <mark style="color:red;">**123**</mark>.
 
